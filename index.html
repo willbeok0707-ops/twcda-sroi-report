@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="社團法人臺灣女性生涯發展協會 2020–2022 女性重返職場重塑生涯就業準備工作坊 SROI 研究報告網頁版">
+  <title>TWCDA 女性就業準備工作坊｜SROI 研究報告</title>
+  <style>
+    :root{
+      --navy:#17365d;--blue:#2e75b6;--sky:#78a9d1;--ink:#243244;--muted:#687486;
+      --line:#dce3ea;--pale:#eef4f8;--soft:#f6f8fa;--green:#397b58;--gold:#a87400;
+      --red:#9b1c1c;--paper:#fff;--max:1160px;--radius:18px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);background:#f4f6f8;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.75}
+    a{color:inherit} button{font:inherit}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .topbar-inner{max-width:var(--max);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:11px 22px}
+    .brand{font-weight:800;color:var(--navy);letter-spacing:.02em}.brand small{display:block;color:var(--muted);font-size:.72rem;font-weight:500}
+    .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}.nav a{text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.84rem;color:#536070}.nav a:hover,.nav a:focus{background:var(--pale);color:var(--navy)}
+    .hero{background:linear-gradient(135deg,#102d50 0%,#173f6d 58%,#2e75b6 100%);color:#fff;padding:80px 22px 62px}
+    .wrap{max-width:var(--max);margin:auto}.eyebrow{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#c8d9e9}
+    h1{font-size:clamp(2.15rem,5vw,4.2rem);line-height:1.12;letter-spacing:-.035em;margin:.45rem 0 1rem;max-width:980px}
+    .hero-lead{max-width:760px;font-size:1.12rem;color:#dfeaf5;margin:0 0 30px}
+    .hero-meta{display:flex;gap:12px;flex-wrap:wrap}.tag{border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.08);padding:7px 12px;border-radius:999px;font-size:.86rem}
+    main{max-width:var(--max);margin:auto;padding:0 22px 80px}.section{padding:70px 0 10px;scroll-margin-top:80px}
+    .section-head{display:grid;grid-template-columns:120px 1fr;gap:25px;align-items:start;margin-bottom:28px}.num{color:var(--blue);font-size:.9rem;font-weight:800;letter-spacing:.14em}.section h2{font-size:clamp(1.75rem,3vw,2.7rem);line-height:1.25;color:var(--navy);margin:0 0 8px}.section-intro{color:var(--muted);max-width:780px;margin:0}
+    .grid{display:grid;gap:18px}.grid-4{grid-template-columns:repeat(4,1fr)}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:0 8px 28px rgba(18,42,66,.05)}
+    .card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}.card p{margin:.25rem 0;color:#4f5c6b}.metric{font-size:2.5rem;line-height:1;color:var(--navy);font-weight:850;letter-spacing:-.04em}.metric span{font-size:.9rem;color:var(--muted);font-weight:600;letter-spacing:0}.metric-label{margin-top:10px;color:#536070;font-size:.9rem}
+    .lead-card{background:linear-gradient(145deg,#fff,#f1f6fa);border-left:6px solid var(--blue)}
+    .sroi-equation{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:18px;margin-top:22px}.equation-block{text-align:center;padding:22px;background:#fff;border:1px solid var(--line);border-radius:14px}.equation-symbol{font-weight:900;color:var(--muted);font-size:1.5rem}
+    .decision{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.decision-row{display:grid;grid-template-columns:160px 1fr;border-bottom:1px solid var(--line)}.decision-row:last-child{border-bottom:0}.decision-label{background:var(--pale);color:var(--navy);font-weight:800;padding:17px 20px}.decision-value{padding:17px 22px}
+    .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:26px;margin:28px 0}.flow-step{position:relative;background:#fff;border:2px solid var(--blue);border-radius:14px;padding:20px 15px;text-align:center;min-height:160px}.flow-step:last-child{border-color:var(--green);background:#eef6f1}.flow-step:not(:last-child)::after{content:"→";position:absolute;right:-23px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--muted);font-weight:800}.flow-step b{display:block;color:var(--navy);font-size:1.05rem;margin-bottom:8px}.flow-step span{font-size:.88rem;color:var(--muted)}
+    .chart{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;margin:20px 0}.chart-title{font-weight:800;color:var(--navy);font-size:1.15rem;margin-bottom:4px}.chart-note{font-size:.84rem;color:var(--muted);margin-bottom:20px}.bar-row{display:grid;grid-template-columns:185px 1fr 54px;gap:15px;align-items:center;margin:13px 0}.bar-label{font-size:.9rem;color:#425163}.track{height:16px;border-radius:9px;background:#e8edf2;overflow:hidden}.fill{height:100%;border-radius:inherit;background:var(--blue)}.bar-value{font-weight:800;color:var(--navy);text-align:right}
+    .stack{height:60px;display:flex;border-radius:12px;overflow:hidden;margin:20px 0 14px}.stack span{display:grid;place-items:center;color:#fff;font-weight:850;font-size:.9rem;min-width:44px}.legend{display:flex;flex-wrap:wrap;gap:14px 22px}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}
+    .method{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;counter-reset:step}.method div{background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:12px;padding:16px 13px;min-height:145px}.method b{display:block;color:var(--navy);font-size:.92rem;margin-bottom:7px}.method span{font-size:.82rem;color:var(--muted)}
+    .stakeholder-map{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stake{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.stake strong{display:block;color:var(--navy)}.stake small{color:var(--muted)}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{border:1px solid var(--line);background:#fff;color:#516071;border-radius:999px;padding:8px 13px;cursor:pointer}.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}.tabpanel{display:none}.tabpanel.active{display:block}
+    .outcome-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.outcome{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}.outcome b{color:var(--navy);display:block}.outcome span{font-size:.88rem;color:var(--muted)}
+    .range{position:relative;height:100px;margin:20px 24px 0}.range-line{position:absolute;left:0;right:0;top:40px;height:6px;background:#dbe3ea;border-radius:5px}.range-band{position:absolute;left:18%;width:57%;top:40px;height:6px;background:linear-gradient(90deg,var(--gold),var(--blue));border-radius:5px}.dot{position:absolute;top:28px;width:28px;height:28px;border-radius:50%;background:var(--navy);border:4px solid #fff;box-shadow:0 0 0 2px var(--navy);transform:translateX(-50%)}.dot-label{position:absolute;top:65px;transform:translateX(-50%);white-space:nowrap;font-size:.82rem;color:var(--muted)}
+    .policy-card{border-top:5px solid var(--blue)}.policy-card .policy-no{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:12px}
+    .sdgs{display:flex;gap:10px;flex-wrap:wrap}.sdg{width:108px;min-height:100px;border-radius:12px;padding:12px;color:#fff;font-weight:800;display:flex;flex-direction:column;justify-content:space-between}.sdg small{font-size:.73rem;font-weight:600}
+    .alert{border:1px solid #efd19b;background:#fff8e8;border-left:6px solid var(--gold);border-radius:14px;padding:18px 20px;margin:22px 0}.alert h3{color:#765600;margin:0 0 8px}.alert ul{margin:5px 0;padding-left:22px}
+    .source{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:30px}.footer{background:#102d50;color:#dce8f3;padding:36px 22px}.footer-inner{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;gap:30px;align-items:end}.footer small{color:#aebfd0}
+    .reveal{opacity:0;transform:translateY(14px);transition:.5s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.nav{display:none}.grid-4,.grid-3{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr}.flow-step:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-31px}.method{grid-template-columns:repeat(2,1fr)}.stakeholder-map{grid-template-columns:repeat(2,1fr)}.section-head{grid-template-columns:1fr}.sroi-equation{grid-template-columns:1fr}.equation-symbol{transform:rotate(90deg)}.bar-row{grid-template-columns:135px 1fr 45px}}
+    @media(max-width:560px){.grid-4,.grid-3,.grid-2,.outcome-grid,.stakeholder-map{grid-template-columns:1fr}.hero{padding-top:58px}.section{padding-top:52px}.method{grid-template-columns:1fr}.decision-row{grid-template-columns:1fr}.decision-label{padding-bottom:8px}.bar-row{grid-template-columns:1fr 42px}.bar-label{grid-column:1/-1}.footer-inner{display:block}.stack{height:100px}}
+    @media print{.topbar{display:none}body{background:#fff}.hero{background:#17365d!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.section{break-inside:avoid;padding-top:34px}.card,.chart{box-shadow:none}.reveal{opacity:1;transform:none}.tabs{display:none}.tabpanel{display:block!important}.footer{background:#fff;color:#333;border-top:1px solid #bbb}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">跳到主要內容</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">TWCDA SROI REPORT<small>女性重返職場・2020–2022</small></div>
+      <nav class="nav" aria-label="頁面導覽">
+        <a href="#summary">摘要</a><a href="#program">方案</a><a href="#method">方法</a><a href="#value">成果</a><a href="#policy">政策建議</a><a href="#notes">資料說明</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Social Return on Investment</div>
+      <h1>女性重返職場重塑生涯<br>就業準備工作坊</h1>
+      <p class="hero-lead">社團法人臺灣女性生涯發展協會，以利害關係人的改變為核心，衡量工作坊在認知、心理、能力、社會與經濟面向所創造的價值。</p>
+      <div class="hero-meta"><span class="tag">研究期間｜2020–2022</span><span class="tag">主要參與學員｜50人</span><span class="tag">工作坊｜9場・288小時</span><span class="tag">報告性質｜SROI研究</span></div>
+    </div>
+  </section>
+
+  <main id="content">
+    <section class="section" id="summary">
+      <div class="section-head"><div class="num">01 / EXECUTIVE</div><div><h2>一元投入，創造 5.07 元社會影響</h2><p class="section-intro">結果顯示，主要價值不只來自就業，更來自女性重新建立自信、自我價值與職涯方向，以及對家庭與服務網絡產生的擴散效果。</p></div></div>
+      <div class="grid grid-4 reveal">
+        <article class="card lead-card"><div class="metric">5.07<span> 倍</span></div><div class="metric-label">每投入新臺幣1元的社會影響價值</div></article>
+        <article class="card"><div class="metric">59<span>%</span></div><div class="metric-label">學員三個子族群合計價值占比</div></article>
+        <article class="card"><div class="metric">68<span>%</span></div><div class="metric-label">認知／態度、心理與能力三類價值合計</div></article>
+        <article class="card"><div class="metric">3.55–8.04</div><div class="metric-label">敏感度分析呈現的SROI區間</div></article>
+      </div>
+      <div class="sroi-equation reveal" aria-label="SROI計算關係">
+        <div class="equation-block"><div class="metric">11.11<span> 百萬元</span></div><div class="metric-label">社會價值現值</div></div><div class="equation-symbol">÷</div>
+        <div class="equation-block"><div class="metric">2.19<span> 百萬元</span></div><div class="metric-label">SROI計算採用投入</div></div><div class="equation-symbol">=</div>
+        <div class="equation-block"><div class="metric">5.07</div><div class="metric-label">社會投資報酬率</div></div>
+      </div>
+      <div class="decision reveal" style="margin-top:24px">
+        <div class="decision-row"><div class="decision-label">政策問題</div><div class="decision-value">因婚育與家庭照顧離開勞動市場的女性，在重返職場時同時面臨心理調適、能力更新、資訊取得與社會支持不足。</div></div>
+        <div class="decision-row"><div class="decision-label">方案回應</div><div class="decision-value">以系統化工作坊、一對一職涯諮詢、履歷與面試支持，協助女性重新定位專業與生涯。</div></div>
+        <div class="decision-row"><div class="decision-label">公部門價值</div><div class="decision-value">回應女性勞動參與、人才投資、家庭支持及性別平等，並以公私協力補足長期陪伴與個別化服務。</div></div>
+      </div>
+    </section>
+
+    <section class="section" id="program">
+      <div class="section-head"><div class="num">02 / PROGRAM</div><div><h2>從內在重建，到重返職場</h2><p class="section-intro">方案不是把「找到工作」當成唯一終點，而是先支持女性重建自我價值與信心，再更新職能、連結資源，形成可持續的職涯選擇。</p></div></div>
+      <div class="flow reveal" aria-label="方案成果鏈">
+        <div class="flow-step"><b>投入</b><span>政府經費<br>協會人力與場域<br>講師與志工</span></div>
+        <div class="flow-step"><b>活動</b><span>就業準備工作坊<br>職涯諮詢<br>資源連結</span></div>
+        <div class="flow-step"><b>產出</b><span>9場工作坊<br>288小時<br>150次授課／諮詢</span></div>
+        <div class="flow-step"><b>成果</b><span>自信與自我效能<br>職場知能<br>角色重新定位</span></div>
+        <div class="flow-step"><b>公共價值</b><span>女性勞動參與<br>家庭穩定<br>社會支持網絡</span></div>
+      </div>
+      <div class="grid grid-4 reveal">
+        <article class="card"><h3>60 次</h3><p>三年工作會議，支撐計畫規劃與執行。</p></article>
+        <article class="card"><h3>600 份</h3><p>工作坊文宣與手冊，擴大資訊觸及。</p></article>
+        <article class="card"><h3>105 次</h3><p>媒體露出，帶動社會認識與倡議。</p></article>
+        <article class="card"><h3>36 場</h3><p>其他單位參訪交流，建立外部網絡。</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="method">
+      <div class="section-head"><div class="num">03 / METHOD</div><div><h2>讓「改變」可描述、可追溯、可檢驗</h2><p class="section-intro">研究依循SROI六個步驟，結合訪談、問卷、財務代理變數與影響調整，並把無謂因子、歸因、移轉、衰退納入判斷。</p></div></div>
+      <div class="method reveal">
+        <div><b>1. 確認範圍</b><span>界定2020–2022工作坊及重要利害關係人。</span></div>
+        <div><b>2. 描繪成果</b><span>以事件鏈呈現投入、活動、產出與成果。</span></div>
+        <div><b>3. 證明與定價</b><span>透過訪談、問卷及財務代理變數估值。</span></div>
+        <div><b>4. 確認影響</b><span>扣除無論如何都會發生或由他人造成的改變。</span></div>
+        <div><b>5. 計算SROI</b><span>計算現值、比率並測試敏感度。</span></div>
+        <div><b>6. 報告與應用</b><span>回饋利害關係人，作為改善與決策依據。</span></div>
+      </div>
+      <h3 style="margin-top:36px;color:var(--navy)">納入成果分析的主要利害關係人</h3>
+      <div class="stakeholder-map reveal">
+        <div class="stake"><strong>學員｜50人</strong><small>全職30、兼職／自創業15、尚未就業5</small></div>
+        <div class="stake"><strong>學員家人｜10人</strong><small>觀察家庭幸福感與負擔變化</small></div>
+        <div class="stake"><strong>志工｜16人</strong><small>行政支援、學員引導與經驗分享</small></div>
+        <div class="stake"><strong>講師｜7人</strong><small>授課與一對一職涯諮詢</small></div>
+        <div class="stake"><strong>協會成員｜6人</strong><small>策略、規劃、管理與執行</small></div>
+        <div class="stake"><strong>政府與場地夥伴</strong><small>納入資源投入，不主張其發生成果</small></div>
+        <div class="stake"><strong>四階段議合</strong><small>探索、深化、問卷、成果確認</small></div>
+        <div class="stake"><strong>研究範圍</strong><small>退出勞動市場兩年以上之女性為主要扶助對象</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="value">
+      <div class="section-head"><div class="num">04 / OUTCOMES</div><div><h2>價值集中於學員，也擴散到家庭與服務網絡</h2><p class="section-intro">學員三類子族群占整體社會價值59%；講師、志工與協會成員也在教學、服務與組織參與中產生改變。</p></div></div>
+      <div class="chart reveal">
+        <div class="chart-title">各利害關係人社會價值占比</div><div class="chart-note">依原報告百分比；四捨五入合計為99%。</div>
+        <div class="bar-row"><div class="bar-label">學員｜全職</div><div class="track"><div class="fill" style="width:100%;background:var(--navy)"></div></div><div class="bar-value">40%</div></div>
+        <div class="bar-row"><div class="bar-label">學員｜兼職／自創業</div><div class="track"><div class="fill" style="width:42.5%"></div></div><div class="bar-value">17%</div></div>
+        <div class="bar-row"><div class="bar-label">講師</div><div class="track"><div class="fill" style="width:40%"></div></div><div class="bar-value">16%</div></div>
+        <div class="bar-row"><div class="bar-label">協會成員</div><div class="track"><div class="fill" style="width:30%;background:var(--green)"></div></div><div class="bar-value">12%</div></div>
+        <div class="bar-row"><div class="bar-label">志工</div><div class="track"><div class="fill" style="width:20%;background:var(--sky)"></div></div><div class="bar-value">8%</div></div>
+        <div class="bar-row"><div class="bar-label">學員家人</div><div class="track"><div class="fill" style="width:12.5%;background:var(--gold)"></div></div><div class="bar-value">5%</div></div>
+        <div class="bar-row"><div class="bar-label">學員｜尚未就業</div><div class="track"><div class="fill" style="width:2.5%;background:#aeb9c4"></div></div><div class="bar-value">1%</div></div>
+      </div>
+      <div class="chart reveal">
+        <div class="chart-title">五類成果價值分布</div><div class="chart-note">認知／態度、心理與能力合計68%，與方案「由內而外」的設計方向一致。</div>
+        <div class="stack" role="img" aria-label="認知態度26%，心理21%，能力21%，社會16%，經濟16%">
+          <span style="width:26%;background:var(--navy)">認知／態度 26%</span><span style="width:21%;background:var(--blue)">心理 21%</span><span style="width:21%;background:var(--sky)">能力 21%</span><span style="width:16%;background:var(--green)">社會 16%</span><span style="width:16%;background:var(--gold)">經濟 16%</span>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="利害關係人成果">
+        <button class="tab" role="tab" aria-selected="true" data-tab="learners">學員</button><button class="tab" role="tab" aria-selected="false" data-tab="family">家人</button><button class="tab" role="tab" aria-selected="false" data-tab="volunteers">志工</button><button class="tab" role="tab" aria-selected="false" data-tab="teachers">講師</button><button class="tab" role="tab" aria-selected="false" data-tab="association">協會成員</button>
+      </div>
+      <div id="learners" class="tabpanel active" role="tabpanel"><div class="outcome-grid"><div class="outcome"><b>全職工作者</b><span>自信心提升39%、角色重新定位28%、關鍵職能16%、自我效能15%、人際滿足2%。</span></div><div class="outcome"><b>兼職／自創業者</b><span>自我價值感42%、職場知能25%、自我覺察15%、身心安頓12%、跨世代溝通3%、人際拓展2%。</span></div><div class="outcome"><b>尚未重返職場者</b><span>增加自我肯定82%、專業職能提升18%。</span></div><div class="outcome"><b>共同洞察</b><span>無論就業型態，自信、自我價值與能力提升都是核心改變。</span></div></div></div>
+      <div id="family" class="tabpanel" role="tabpanel"><div class="outcome-grid"><div class="outcome"><b>家庭幸福感</b><span>占家人成果價值56%。</span></div><div class="outcome"><b>減輕家庭負擔</b><span>占家人成果價值44%。</span></div></div></div>
+      <div id="volunteers" class="tabpanel" role="tabpanel"><div class="outcome-grid"><div class="outcome"><b>自我成長</b><span>43%</span></div><div class="outcome"><b>溝通協調</b><span>33%</span></div><div class="outcome"><b>強化同理心</b><span>13%</span></div><div class="outcome"><b>成就感</b><span>11%</span></div></div></div>
+      <div id="teachers" class="tabpanel" role="tabpanel"><div class="outcome-grid"><div class="outcome"><b>成就感</b><span>31%</span></div><div class="outcome"><b>專業知能與自我成長</b><span>20%</span></div><div class="outcome"><b>擴展工作能力與視野</b><span>19%</span></div><div class="outcome"><b>其他</b><span>滿足感14%、同理心10%、問題解決6%。</span></div></div></div>
+      <div id="association" class="tabpanel" role="tabpanel"><div class="outcome-grid"><div class="outcome"><b>擴展社會影響力</b><span>38%</span></div><div class="outcome"><b>利他與同理</b><span>實踐利他14%、增長同理14%。</span></div><div class="outcome"><b>正面價值觀</b><span>13%</span></div><div class="outcome"><b>人際與社會關懷</b><span>拓展人際12%、社會關懷9%。</span></div></div></div>
+
+      <div class="chart reveal" style="margin-top:30px">
+        <div class="chart-title">敏感度分析：結論方向穩定，但比率受假設影響</div><div class="chart-note">最低情境為移轉因子30%（3.55）；最高情境為學員人數增加一倍（8.04）。基準值為5.07。</div>
+        <div class="range" aria-label="SROI敏感度區間3.55至8.04，基準5.07">
+          <div class="range-line"></div><div class="range-band"></div>
+          <div class="dot" style="left:18%;background:var(--gold)"></div><div class="dot-label" style="left:18%">最低 3.55</div>
+          <div class="dot" style="left:38%;background:var(--navy)"></div><div class="dot-label" style="left:38%">基準 5.07</div>
+          <div class="dot" style="left:75%;background:var(--blue)"></div><div class="dot-label" style="left:75%">最高 8.04</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="policy">
+      <div class="section-head"><div class="num">05 / POLICY</div><div><h2>從單次培訓，走向女性永續人才支持系統</h2><p class="section-intro">原報告建議政府以「人才投資」思維看待二度就業女性，透過公私協力建立長期、個別化且可轉介的支持網絡。</p></div></div>
+      <div class="grid grid-3 reveal">
+        <article class="card policy-card"><div class="policy-no">1</div><h3>保留心理與認知支持</h3><p>工作坊最主要的價值集中在自信、自我價值、心理與能力。未來課程應維持安全、具歸屬感的女性支持環境。</p></article>
+        <article class="card policy-card"><div class="policy-no">2</div><h3>建立延伸與個別服務</h3><p>一對一職涯諮詢、履歷健檢、模擬面試及低成本進修資源，有助延長成果持續期並回應不同背景的需求。</p></article>
+        <article class="card policy-card"><div class="policy-no">3</div><h3>擴大公私協力網絡</h3><p>串接就業、心理、家庭、教育與企業資源，建立雙向轉介及女性人才發展平台，降低重返職場的制度障礙。</p></article>
+      </div>
+      <div class="card reveal" style="margin-top:20px;border-left:6px solid var(--green)"><h3>政策對話主張</h3><p>將二度就業女性視為國家永續人才的一部分，而非短期就業補助對象。政府可支持長期陪伴、跨單位轉介、企業認知改變與成果追蹤，使女性過去累積的能力得以重新進入勞動市場。</p></div>
+      <h3 style="margin-top:34px;color:var(--navy)">對應永續發展目標</h3>
+      <div class="sdgs reveal" aria-label="永續發展目標">
+        <div class="sdg" style="background:#e5243b">SDG 1<small>消除貧窮</small></div><div class="sdg" style="background:#4c9f38">SDG 3<small>健康與福祉</small></div><div class="sdg" style="background:#c5192d">SDG 4<small>優質教育</small></div><div class="sdg" style="background:#ff3a21">SDG 5<small>性別平等</small></div><div class="sdg" style="background:#a21942">SDG 8<small>合適工作與經濟成長</small></div><div class="sdg" style="background:#dd1367">SDG 10<small>減少不平等</small></div><div class="sdg" style="background:#19486a">SDG 17<small>夥伴關係</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="section-head"><div class="num">06 / GOVERNANCE</div><div><h2>資料透明，才能讓影響力成為決策依據</h2><p class="section-intro">本頁依原始Word報告轉譯為網頁閱讀格式。下列差異存在於原稿內，正式對外使用前應由研究團隊核對。</p></div></div>
+      <div class="alert reveal"><h3>原稿數值待核對</h3><ul><li>投入資源彙整表列「總計 2,297,808 元」，SROI計算表則採「總投入 2,192,208 元」。</li><li>SROI計算採用社會價值現值 11,113,696.47 元；另一份利害關係人社會價值彙整表合計為 11,452,934.87 元。</li><li>本網頁以原稿明確陳述的 SROI 5.07 作為主結論，並保留上述差異，不自行修改研究結果。</li></ul></div>
+      <div class="grid grid-2 reveal">
+        <article class="card"><h3>解讀限制</h3><p>SROI是建立在成果、財務代理變數、無謂因子、歸因、移轉、衰退及持續期等假設上的估值，不等於現金收益，也不應單獨作為補助或採購決策。</p></article>
+        <article class="card"><h3>建議正式發布前補強</h3><p>統一投入與社會價值合計、補上版本日期與核准人、逐項連結來源ID，並說明樣本、代表性、負面成果與外部驗證狀態。</p></article>
+      </div>
+      <p class="source">資料來源：〈社團法人臺灣女性生涯發展協會SROI研究報告〉中文版 v23 final。網頁內容為閱讀轉譯，研究範圍、數值與主張均以原始報告為準。本頁未部署，所有程式與資料均包含於單一HTML檔案，可離線瀏覽與列印。</p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><div><strong>社團法人臺灣女性生涯發展協會</strong><br><small>女性重返職場重塑生涯就業準備工作坊｜SROI研究報告網頁版</small></div><small>本地離線版・未部署</small></div></footer>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
+      document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected','false'));
+      document.querySelectorAll('.tabpanel').forEach(p=>p.classList.remove('active'));
+      btn.setAttribute('aria-selected','true');document.getElementById(btn.dataset.tab).classList.add('active');
+    }));
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
+
+
